@@ -1,10 +1,10 @@
 {
   "version": "D-SCALP V3.9",
   "motor": "pine_v39_pro",
-  "ultimo_ts_evento": 1797859500000,
+  "ultimo_ts_evento": 1797861600000,
   "ultimo_update_id": 941241245,
   "operar_finde": false,
-  "ultima_hora_reporte": "2026-12-21_09",
+  "ultima_hora_reporte": "2026-12-21_10",
   "ultimo_cierre_diario": "2026-12-18",
   "ops_finde_pendientes": []
 }
